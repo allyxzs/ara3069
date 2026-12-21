@@ -1,0 +1,20 @@
+# Dependencies (none required at runtime; ignore local installs)
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local environment
+.env
+.env.local
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build / coverage output
+dist/
+coverage/
